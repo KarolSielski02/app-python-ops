@@ -23,7 +23,7 @@ pipeline {
         stage('Run Docker Container') {
             steps {
                 script {
-                    docker.image(env.DOCKER_IMAGE).run('-p 5000:5000')
+                    docker.image(env.DOCKER_IMAGE).run('-p 5001:5000')
                 }
             }
         }
